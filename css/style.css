@@ -102,7 +102,7 @@ header {
     font-family: 'Poppins', sans-serif;
 }
 
-/* Baris Atas */
+
 #hero .hero-top {
     width: 100%;
     display: flex;
@@ -121,7 +121,7 @@ header {
     margin-left: 10px;
 }
 
-/* Bagian Tengah: Teks Portfolio Besar & Nama Sambung */
+
 #hero .hero-center {
     position: relative;
     display: flex;
@@ -150,7 +150,7 @@ header {
     white-space: nowrap;
 }
 
-/* Quote */
+
 #hero .quote {
     margin-top: 8px;
     margin-bottom: 16px;
@@ -175,7 +175,7 @@ header {
     margin: 0 auto;
 }
 
-/* Foto di sebelah kiri */
+
 #about .about-img {
     flex: 0 0 280px;
 }
@@ -190,7 +190,7 @@ header {
     box-shadow: 0 10px 24px rgba(15, 23, 42, 0.12);
 }
 
-/* Teks di sebelah kanan */
+
 #about .about-content {
     flex: 1;
 }
@@ -224,7 +224,7 @@ header {
     border-radius: 0 10px 10px 0;
 }
 
-/* Responsif untuk layar kecil / HP */
+
 @media (max-width: 768px) {
     #about {
         padding: 32px 20px;
@@ -256,7 +256,7 @@ header {
     font-size: 2rem;
     color: #1e293b;
     margin-bottom: 20px;
-    /* Tambahan tipis: garis aksen kecil di bawah judul */
+    
     display: inline-block;
     border-bottom: 3px solid #3b82f6;
     padding-bottom: 6px;
@@ -273,25 +273,25 @@ header {
     border-left: 5px solid #1e293b;
     border-radius: 8px;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
-    /* Tambahan agar logo dan teks sejajar ke samping */
+    
     display: flex;
     align-items: center;
     gap: 12px;
-    /* Tambahan tipis: font lebih tegas & animasi halus */
+    
     font-weight: 500;
     color: #1e293b;
     transition: all 0.25s ease;
     cursor: default;
 }
 
-/* Tambahan baru: Efek melayang & berubah warna border saat kursor diarahkan */
+
 #skills li:hover {
     transform: translateY(-4px);
     box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
     border-left-color: #3b82f6;
 }
 
-/* Tambahan baru: Memastikan ukuran dan sudut logo seragam */
+
 #skills li img {
     width: 30px;
     height: 30px;
@@ -300,7 +300,7 @@ header {
 }
 
 
-/* Tambahan baru untuk mengatur ukuran logo */
+
 #skills li img {
     width: 32px;
     height: 32px;
@@ -359,7 +359,7 @@ header {
     text-decoration: underline;
 }
 
-/* tombol sosial media */
+
 .sosmed-links {
     display: flex;
     justify-content: center;
