@@ -1,0 +1,404 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+body {
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #1e293b;
+    padding: 15px 40px;
+}
+.logo, .nav-links a {
+    color: #fff;
+    text-decoration: none;
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+.section-box {
+    max-width: 800px;
+    margin: 25px auto;
+    padding: 25px;
+    background: #fff;
+    border-radius: 8px;
+}
+#hero {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+.hero-img img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #666;
+}
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    font-family: "Times New Roman", serif;
+    font-weight: bold;
+}
+div {
+    margin-bottom: 15px;
+    font-family: "Times New Roman", serif;
+    font-weight: normal;
+}
+
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+
+.section-box {
+    max-width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 80px 15%;
+    border-radius: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+
+/* Slide 1: Beranda */
+#hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+    color: #ffffff;
+    padding: 40px 60px;
+    position: relative;
+    overflow: hidden;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Baris Atas */
+#hero .hero-top {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.95rem;
+    color: #cbd5e1;
+    letter-spacing: 1px;
+}
+#hero .hero-top .line {
+    display: inline-block;
+    width: 50px;
+    height: 1px;
+    background-color: #94a3b8;
+    vertical-align: middle;
+    margin-left: 10px;
+}
+
+/* Bagian Tengah: Teks Portfolio Besar & Nama Sambung */
+#hero .hero-center {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0;
+    text-align: center;
+}
+#hero .big-title {
+    font-size: clamp(11rem, 15vw, 10rem);
+    font-weight: 800;
+    letter-spacing: -3px;
+    color: #0f172a;
+    line-height: 1;
+    user-select: none;
+    margin: 0;
+    
+}
+#hero .script-name {
+    position: absolute;
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(6rem, 8vw, 7rem);
+    color: #ffffff;
+    text-shadow: 0 4px 15px rgba(0, 0, 0, 0.45);
+    transform: rotate(-4deg);
+    white-space: nowrap;
+}
+
+/* Quote */
+#hero .quote {
+    margin-top: 8px;
+    margin-bottom: 16px;
+    padding-left: 12px;
+    border-left: 3px solid #94a3b8;
+    font-style: italic;
+    color: #e2e8f0;
+    font-size: 0.95rem;
+}
+
+/* Slide 2: Tentang Saya */
+#about {
+    background-color: #ffffff;
+    padding: 48px 60px;
+}
+
+#about .about-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Foto di sebelah kiri */
+#about .about-img {
+    flex: 0 0 280px;
+}
+
+#about .about-img img {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    /* Geser fokus ke bawah agar badan lebih kelihatan */
+    object-position: 50% 55%;
+    border-radius: 16px;
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.12);
+}
+
+/* Teks di sebelah kanan */
+#about .about-content {
+    flex: 1;
+}
+
+#about h2 {
+    font-size: 3rem;
+    color: #1e293b;
+    margin-bottom: 14px;
+    padding-bottom: 6px;
+    border-bottom: 3px solid #1e293b;
+    display: inline-block;
+    font-family: times new roman, serif;
+}
+
+#about .about-lead {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #1e293b;
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+#about .about-desc {
+    font-size: 1.02rem;
+    line-height: 1.8;
+    color: #334155;
+    text-align: left;
+    padding: 14px 18px;
+    border-left: 4px solid #1e293b;
+    background-color: #f8fafc;
+    border-radius: 0 10px 10px 0;
+}
+
+/* Responsif untuk layar kecil / HP */
+@media (max-width: 768px) {
+    #about {
+        padding: 32px 20px;
+    }
+
+    #about .about-wrapper {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    #about .about-img {
+        flex: none;
+        width: 100%;
+        max-width: 260px;
+    }
+
+    #about .about-img img {
+        height: 280px;
+    }
+}
+
+
+
+/* Slide 3: Keahlian */
+#skills {
+    background-color: #f1f5f9;
+}
+#skills h2 {
+    font-size: 2rem;
+    color: #1e293b;
+    margin-bottom: 20px;
+    /* Tambahan tipis: garis aksen kecil di bawah judul */
+    display: inline-block;
+    border-bottom: 3px solid #3b82f6;
+    padding-bottom: 6px;
+}
+#skills ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+#skills li {
+    background: #ffffff;
+    padding: 18px 20px;
+    border-left: 5px solid #1e293b;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    /* Tambahan agar logo dan teks sejajar ke samping */
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    /* Tambahan tipis: font lebih tegas & animasi halus */
+    font-weight: 500;
+    color: #1e293b;
+    transition: all 0.25s ease;
+    cursor: default;
+}
+
+/* Tambahan baru: Efek melayang & berubah warna border saat kursor diarahkan */
+#skills li:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    border-left-color: #3b82f6;
+}
+
+/* Tambahan baru: Memastikan ukuran dan sudut logo seragam */
+#skills li img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+    border-radius: 6px;
+}
+
+
+/* Tambahan baru untuk mengatur ukuran logo */
+#skills li img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+    border-radius: 4px;
+}
+
+/* Slide 4: Karya  */
+#projects {
+    background-color: #ffffff;
+}
+#projects h2 {
+    font-size: 2rem;
+    color: #1e293b;
+    margin-bottom: 20px;
+}
+#projects .project-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+#projects .project-item {
+    background: #f8fafc;
+    padding: 20px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+}
+
+/* ===  KONTAK & SOSIAL MEDIA === */
+
+#contact {
+    background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+    text-align: center;
+    align-items: center;
+}
+
+#contact h2 {
+    font-size: 2rem;
+    color: #1e293b;
+    margin-bottom: 16px;
+    padding-bottom: 8px;
+    border-bottom: 3px solid #1e293b;
+}
+
+#contact p {
+    max-width: 650px;
+    margin: 0 auto 14px auto;
+    color: #334155;
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
+
+#contact p a {
+    color: #1e293b;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* tombol sosial media */
+.sosmed-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px; 
+    margin-top: 25px;
+    margin-bottom: 0;
+}
+
+/* Desain tiap sosial media */
+.sosmed-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background-color: #ffffff;
+    color: #1e293b;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 50px;
+    border: 2px solid #cbd5e1;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+
+.sosmed-item img {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+
+.sosmed-item:hover {
+    background-color: #1e293b;
+    color: #ffffff;
+    border-color: #1e293b;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 16px rgba(30, 41, 59, 0.2);
+}
+
