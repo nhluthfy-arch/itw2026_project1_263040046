@@ -15,17 +15,26 @@
 
     
     <header>
-        <nav class="navbar">
-            <a href="#hero" class="logo">Luthfy</a>
-            <ul class="nav-links">
-                <li><a href="#hero">Beranda</a></li>
-                <li><a href="#about">Tentang</a></li>
-                <li><a href="#skills">Keahlian</a></li>
-                <li><a href="#projects">Karya</a></li>
-                <li><a href="#contact">Kontak</a></li>
-            </ul>
-        </nav>
-    </header>
+    <nav class="navbar">
+        <a href="#hero" class="logo">Luthfy</a>
+
+        <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Buka menu navigasi">
+        <label for="menu-toggle" class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </label>
+
+        <ul class="nav-links">
+            <li><a href="#hero">Beranda</a></li>
+            <li><a href="#about">Tentang</a></li>
+            <li><a href="#skills">Keahlian</a></li>
+            <li><a href="#projects">Karya</a></li>
+            <li><a href="#contact">Kontak</a></li>
+        </ul>
+    </nav>
+</header>
+
 
     <main>
         
@@ -54,36 +63,104 @@
 
     <section id="about" class="section-box">
     <div class="about-wrapper">
-        
         <div class="about-img">
-        >
-            
+            <img src="img/WhatsApp Image 2026-11-30 at 20.05.03.jpeg" alt="Foto Luthfy">
+            <span class="about-status">Teknik Informatika • UNPAS</span>
         </div>
 
-        
         <div class="about-content">
+            <span class="about-tag">Profil Singkat</span>
             <h2>Tentang Saya</h2>
+
             <p class="about-lead">
                 Sa ini anak kuliah Teknik Informatika di Universitas Pasundan, alumni dari SMAN 1 Darangdan.
             </p>
+
             <p class="about-desc">
                 Kalau su lepas jam kuliah deng belajar hal-hal baru di dunia teknologi, sa paling senang baku hantam bulu tangkis deng lari pagi supaya badan tetap bugar deng pikiran fokus. Sa juga suka coba-coba bikin karya kreatif yang simpel tapi ada manfaatnya. Harapan paling besar buat sa ke depan, mau jadi orang yang sukses supaya bisa bikin mama deng bapa bangga serta senang hati.
             </p>
+
+            <div class="about-highlights">
+                <div class="highlight-pill">
+                    <strong>Pendidikan:</strong> S1 Teknik Informatika (UNPAS)
+                </div>
+                <div class="highlight-pill">
+                    <strong>Hobi:</strong> Bulu Tangkis &amp; Lari Pagi
+                </div>
+                <div class="highlight-pill">
+                    <strong>Fokus:</strong> Karya Kreatif &amp; Bermanfaat
+                </div>
+            </div>
         </div>
     </div>
     </section>
 
+    <section id="skills" class="section-box">
+    <div class="skills-header">
+        <span class="skills-tag">Kompetensi Utama</span>
+        <h2>Keahlian</h2>
+        <p class="skills-subtitle"> Alat dan kemampuan yang saya gunakan untuk membuat konten visual, video, pengelolaan akun, dan dokumentasi.</p>
+    </div>
+
+    <ul class="skills-grid">
+        <li class="skill-card">
+            <div class="skill-icon-wrap">
+                <img src="img/Canva.jpg" alt="Logo Canva">
+            </div>
+            <div class="skill-content">
+                <div class="skill-top">
+                    <h3>Desain Grafis (Canva)</h3>
+                    <span class="skill-badge">Visual</span>
+                </div>
+                <p>Poster, feed media sosial, presentasi, dan aset promosi.</p>
+            </div>
+        </li>
+
+        <li class="skill-card">
+            <div class="skill-icon-wrap">
+                <img src="img/capcut.jpg" alt="Logo CapCut">
+            </div>
+            <div class="skill-content">
+                <div class="skill-top">
+                    <h3>Edit Video (CapCut)</h3>
+                    <span class="skill-badge">Video</span>
+                </div>
+                <p>Reels, TikTok, transisi, subtitle, dan pemotongan video pendek.</p>
+            </div>
+        </li>
+
+        <li class="skill-card">
+            <div class="skill-icon-wrap">
+                <img src="img/medsos.jpg" alt="Logo Medsos">
+            </div>
+            <div class="skill-content">
+                <div class="skill-top">
+                    <h3>Manajemen Media Sosial</h3>
+                    <span class="skill-badge">Konten</span>
+                </div>
+                <p>Perencanaan konten, penjadwalan unggahan, dan konsistensi branding.</p>
+            </div>
+        </li>
+
+        <li class="skill-card">
+            <div class="skill-icon-wrap">
+                <img src="img/Microsoft.jpg" alt="Logo Office">
+            </div>
+            <div class="skill-content">
+                <div class="skill-top">
+                    <h3>Microsoft Office / Google Docs</h3>
+                    <span class="skill-badge">Produktivitas</span>
+                </div>
+                <p>Penyusunan dokumen, laporan, tabel data, dan kolaborasi daring.</p>
+            </div>
+        </li>
+    </ul>
+</section>
+
+
         
 
-    <section id="skills" class="section-box">
-    <h2>Keahlian</h2>
-    <ul>
-        <li><img src="img/Canva.jpg" alt="Logo Canva"> Desain Grafis (Canva)</li>
-        <li><img src="img/capcut.jpg" alt="Logo CapCut"> Edit Video (CapCut)</li>
-        <li><img src="img/medsos.jpg" alt="Logo Medsos"> Manajemen Media Sosial</li>
-        <li><img src="img/Microsoft.jpg" alt="Logo Office"> Microsoft Office / Google Docs</li>
-    </ul>
-    </section>
+    
     <section id="projects" class="section-box">
     <h2>Karya</h2>
 
