@@ -797,3 +797,75 @@ header {
     box-shadow: 0 8px 16px rgba(30, 41, 59, 0.2);
 }
 
+/* Tambahan CSS Form Kontak */
+.contact-form {
+    width: 100%;
+    max-width: 550px;
+    margin: 24px auto 0 auto;
+    padding: 24px;
+    background-color: #ffffff;
+    border: 2px solid #cbd5e1;
+    border-radius: 16px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+    text-align: left;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    font-weight: 600;
+    color: #1e293b;
+    font-size: 0.95rem;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 0.98rem;
+    color: #1e293b;
+    background-color: #f8fafc;
+    box-sizing: border-box;
+    transition: border-color 0.25s ease, background-color 0.25s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #1e293b;
+    background-color: #ffffff;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.btn-kirim {
+    width: 100%;
+    padding: 12px 20px;
+    border: 2px solid #1e293b;
+    border-radius: 50px;
+    background-color: #1e293b;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-kirim:hover {
+    background-color: #ffffff;
+    color: #1e293b;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(30, 41, 59, 0.15);
+}
